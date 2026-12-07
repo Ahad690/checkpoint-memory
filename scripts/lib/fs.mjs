@@ -138,6 +138,7 @@ export function commandWithProtocol(protocol, checkpointPath, harness) {
     "",
     "Rules:",
     "- Follow the protocol below exactly; do not replace it with a short chat summary.",
+    "- Ignore the protocol's closing note about a persistence hook; in this harness you are the writer.",
     "- Do not compact or delete the conversation.",
     "- Reply with the absolute path when the file is written.",
     `- This command is invoked as \`${slash}\`.`,

@@ -1,0 +1,4 @@
+node_modules/
+*.log
+checkpoints/
+.DS_Store
